@@ -8,7 +8,7 @@ enableCORS = false
 enableXsrfProtection = true
 liveSave = true
 runOnSave = true
-port = 8501
+port = 8000
 
 [global]
 developmentMode = false
